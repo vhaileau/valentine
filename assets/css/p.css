@@ -1,0 +1,231 @@
+/* Page plein écran (public) */
+.page {
+  min-height: 100vh;
+  padding: 22px 16px 34px;
+  background: #fff;
+}
+
+/* centre la “page” */
+.page-inner {
+  max-width: 980px;
+  margin: 0 auto;
+  min-height: calc(100vh - 56px);
+  display: grid;
+  place-items: center;
+}
+
+/* Card = page finale */
+.card {
+  position: relative;
+  width: 100%;
+  max-width: 760px;
+  min-height: 520px;
+
+  border-radius: 32px;
+  background: rgba(250, 250, 250, 0.96);
+  border: 1px solid rgba(0,0,0,0.05);
+  box-shadow: 0 26px 90px rgba(0,0,0,0.12);
+  overflow: hidden;
+}
+
+/* États + transition douce */
+.state {
+  position: absolute;
+  inset: 0;
+  padding: 66px 28px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  opacity: 0;
+  transform: scale(0.965);
+  filter: blur(5px);
+
+  transition:
+    opacity 520ms cubic-bezier(.22,.61,.36,1),
+    transform 520ms cubic-bezier(.22,.61,.36,1),
+    filter 520ms cubic-bezier(.22,.61,.36,1);
+
+  pointer-events: none;
+}
+
+.state.is-active {
+  opacity: 1;
+  transform: scale(1);
+  filter: blur(0);
+  pointer-events: auto;
+}
+
+.question {
+  font-size: clamp(1.6rem, 3.4vw, 2.2rem);
+  text-align: center;
+  font-weight: 800;
+  margin-bottom: 28px;
+  max-width: 620px;
+  line-height: 1.15;
+}
+
+/* ✅ Playground: vraie zone de déplacement */
+.buttons {
+  position: relative;
+  width: min(520px, 100%);
+  height: 170px;
+  margin-top: 10px;
+}
+
+/* Base button */
+.btn {
+  border: none;
+  border-radius: 999px;
+  padding: 12px 22px;
+  font-weight: 800;
+  cursor: pointer;
+  font-size: 1.02rem;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.btn.yes {
+  background: #ff4d6d;
+  color: #fff;
+
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(calc(-50% - 90px), -50%);
+}
+
+.btn.no {
+  background: #e7e7e7;
+  color: #111;
+
+  position: absolute;
+  left: 50%;
+  top: 50%;
+
+  --tx: 0px;
+  --ty: 0px;
+  transform: translate(calc(-50% + 90px + var(--tx)), calc(-50% + var(--ty)));
+
+  will-change: transform;
+  transition: transform 220ms cubic-bezier(.22,.61,.36,1);
+}
+
+.btn.no:active {
+  transform: translate(calc(-50% + 90px + var(--tx)), calc(-50% + var(--ty))) scale(0.98);
+}
+
+/* Résultat */
+.result-media {
+  width: 190px;
+  height: 190px;
+  border-radius: 26px;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid rgba(0,0,0,0.08);
+  box-shadow: 0 14px 44px rgba(0,0,0,0.12);
+  margin-bottom: 18px;
+
+  display: grid;
+  place-items: center;
+}
+
+.result-media img{
+  max-height: 260px;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+
+.result-title {
+  font-size: clamp(1.6rem, 3vw, 2.1rem);
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.result-subtitle {
+  color: #444;
+  font-size: 1.06rem;
+  text-align: center;
+  max-width: 560px;
+  margin-bottom: 22px;
+  white-space: pre-wrap;
+}
+
+.result-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.btn.dark {
+  background: #111;
+  color: #fff;
+}
+
+/* Canvas fireworks */
+#fireworks {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  opacity: 0;
+}
+#fireworks.is-on { opacity: 1; }
+
+/* Media au-dessus de la question */
+.question-media{
+  width: 210px;
+  height: 210px;
+  border-radius: 26px;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid rgba(0,0,0,0.08);
+  box-shadow: 0 14px 44px rgba(0,0,0,0.10);
+  margin-bottom: 18px;
+
+  display: none; /* caché par défaut si pas de media */
+  place-items: center;
+}
+
+.question-media.is-on{
+  display: grid;
+}
+
+.question-media img{
+  max-height: 210px;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  object-fit: contain;
+  display: block;
+}
+.question-media,
+.result-media{
+  width: 210px;
+  height: 210px;
+  border-radius: 26px;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid rgba(0,0,0,0.08);
+  box-shadow: 0 14px 44px rgba(0,0,0,0.12);
+  margin-bottom: 18px;
+  display: grid;
+  place-items: center;
+}
+.question-media img,
+.result-media img{
+  max-height: 100%;
+  max-width: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display:block;
+}

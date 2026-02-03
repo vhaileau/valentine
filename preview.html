@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Prévisualisation — Pose la question ❤️</title>
+  <meta name="description" content="Prévisualise ta carte animée avant de la partager. Ajuste et valide en un clic 💌" />
+  <link rel="canonical" href="https://poselaquestion.fr/preview.html" />
+
+  <!-- Recommandé : page outil, pas une page SEO -->
+  <meta name="robots" content="noindex, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Pose la question" />
+  <meta property="og:title" content="Prévisualisation — Pose la question ❤️" />
+  <meta property="og:description" content="Prévisualise ta carte animée avant de la partager 💌" />
+  <meta property="og:url" content="https://poselaquestion.fr/preview.html" />
+  <meta property="og:image" content="https://poselaquestion.fr/assets/img/success-demo.png" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Prévisualisation — Pose la question ❤️" />
+  <meta name="twitter:description" content="Prévisualise ta carte animée 💌" />
+  <meta name="twitter:image" content="https://poselaquestion.fr/assets/img/success-demo.png" />
+
+  <meta name="theme-color" content="#ff5a8a" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/preview.css" />
+
+  <!-- Favicons -->
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/favicon/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon/favicon-16x16.png" />
+  <link rel="manifest" href="assets/img/favicon/site.webmanifest" />
+  <link rel="icon" href="assets/img/favicon/favicon.ico" />
+</head>
+
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="logo" href="index.html">💘 PoseLaQuestion</a>
+    <nav class="nav">
+      <a class="cta-small" href="create.html">Modifier</a>
+    </nav>
+  </div>
+</header>
+
+<main class="page">
+  <div class="page-inner">
+
+    <div class="card" id="card">
+
+      <!-- ÉTAT QUESTION -->
+    <section class="state state-question is-active" id="stateQuestion">
+
+    <div class="question-media" id="qMediaWrap"></div>
+
+    <p class="question" id="qText">…</p>
+
+
+        <div class="buttons" id="buttonsWrap">
+          <button class="btn yes" id="yesBtn" type="button">Oui ❤️</button>
+          <button class="btn no demo-no" id="noBtn" type="button">Non 😅</button>
+        </div>
+
+        <!-- Optionnel : watermark preview -->
+        <div class="watermark">APERÇU</div>
+      </section>
+
+      <!-- ÉTAT RÉSULTAT -->
+      <section class="state state-result" id="stateResult">
+        <div class="result-media" id="mediaWrap"></div>
+        <h2 class="result-title" id="rTitle">YESSS 💘</h2>
+        <p class="result-subtitle" id="rSubtitle"></p>
+
+        <div class="result-actions">
+          <button class="btn dark" id="replayBtn" type="button">Rejouer</button>
+          <button class="btn" id="publishBtn" type="button">Valider & créer le lien</button>
+        </div>
+        <div id="uploadBox" class="upload-box" hidden>
+          <div class="upload-label">
+            <span>Upload…</span>
+            <span id="uploadPercent">0%</span>
+          </div>
+          <div class="upload-bar">
+            <div id="uploadFill" class="upload-fill" style="width:0%"></div>
+          </div>
+        </div>
+
+
+
+        <div class="watermark">APERÇU</div>
+      </section>
+
+      <!-- Canvas fireworks (si tu veux l’activer plus tard) -->
+      <canvas id="fireworks"></canvas>
+
+    </div>
+
+  </div>
+</main>
+
+<script src="assets/js/preview.js"></script>
+</body>
+</html>

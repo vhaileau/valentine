@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Créer ma carte — Pose la question ❤️</title>
+  <meta name="description" content="Crée ta carte animée en quelques secondes, puis partage un lien unique pour poser LA question 💌" />
+  <link rel="canonical" href="https://poselaquestion.fr/create.html" />
+
+  <!-- Page outil : recommandé -->
+  <meta name="robots" content="noindex, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Pose la question" />
+  <meta property="og:title" content="Créer ma carte — Pose la question ❤️" />
+  <meta property="og:description" content="Crée ta carte animée et partage un lien unique 💌" />
+  <meta property="og:url" content="https://poselaquestion.fr/create.html" />
+  <meta property="og:image" content="https://poselaquestion.fr/assets/img/success-demo.png" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Créer ma carte — Pose la question ❤️" />
+  <meta name="twitter:description" content="Crée ta carte animée et partage un lien unique 💌" />
+  <meta name="twitter:image" content="https://poselaquestion.fr/assets/img/success-demo.png" />
+
+  <meta name="theme-color" content="#ff5a8a" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="/assets/css/main.css" />
+  <link rel="stylesheet" href="/assets/css/create.css" />
+
+  <!-- Favicons (en absolu pour éviter les soucis selon l’URL) -->
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/favicon/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon/favicon-16x16.png" />
+  <link rel="manifest" href="/assets/img/favicon/site.webmanifest" />
+  <link rel="icon" href="/assets/img/favicon/favicon.ico" />
+</head>
+
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="logo" href="index.html">💘 PoseLaQuestion</a>
+
+    <nav class="nav">
+      <a class="cta-small" href="preview.html">Aperçu</a>
+    </nav>
+  </div>
+</header>
+
+<main class="create">
+  <div class="create-inner">
+
+    <div class="create-head">
+      <h1>Créer ta page ✨</h1>
+      <p>Remplis, prévisualise, puis tu pourras partager.</p>
+    </div>
+
+    <form id="createForm" class="form">
+      <div class="field">
+        <label for="question">Question</label>
+        <input id="question" name="question" type="text" placeholder="On passe la Saint-Valentin ensemble ?" maxlength="90" required>
+      </div>
+
+      <div class="field">
+        <label for="questionMedia">Image / GIF (affiché avec la question)</label>
+        <input id="questionMedia" name="questionMedia" type="file" accept="image/*" />
+        <small class="hint">Optionnel. Petit visuel au-dessus de la question.</small>
+
+      </div>
+
+
+      <div class="grid-2">
+        <div class="field">
+          <label for="yesText">Réponse (Oui)</label>
+          <input id="yesText" name="yesText" type="text" placeholder="Oui ❤️" maxlength="20" value="Oui ❤️" required>
+        </div>
+
+        <div class="field">
+          <label for="noText">Réponse timide</label>
+          <input id="noText" name="noText" type="text" placeholder="Non 😅" maxlength="20" value="Non 😅" required>
+          <small class="hint">Celle qui bouge quand on approche.</small>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="media">Image / GIF (affiché après “Oui”)</label>
+        <input id="media" name="media" type="file" accept="image/*" />
+        <small class="hint">PNG/JPG/GIF. Idéal : carré, léger.</small>
+
+      </div>
+
+      <div class="field">
+        <label for="resultTitle">Titre après “Oui”</label>
+        <input id="resultTitle" name="resultTitle" type="text" placeholder="YESSS 🥹💘" maxlength="40" required>
+      </div>
+
+      <div class="field">
+        <label for="resultSubtitle">Sous-titre (optionnel)</label>
+        <textarea id="resultSubtitle" name="resultSubtitle" placeholder="J’avais trop envie que tu dises oui ❤️" maxlength="120" rows="3"></textarea>
+      </div>
+
+      <div class="actions">
+        <button class="btn" type="submit">Prévisualiser</button>
+        <button class="btn ghost" type="button" id="resetDraft">Réinitialiser</button>
+      </div>
+
+    </form>
+
+  </div>
+</main>
+
+<script src="assets/js/create.js"></script>
+</body>
+</html>

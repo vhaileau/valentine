@@ -1,0 +1,389 @@
+.hero {
+  min-height: 90vh;
+  background: radial-gradient(circle at top, #ffe5ec, #fff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px;
+}
+
+.hero h1 {
+  font-size: clamp(2.4rem, 5vw, 3.5rem);
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  max-width: 500px;
+  margin: 0 auto 30px;
+}
+
+.demo {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.demo h2 {
+  margin-bottom: 40px;
+}
+
+.steps {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-bottom: 50px;
+}
+
+.step {
+  background: #fff;
+  padding: 20px;
+  border-radius: 16px;
+  width: 200px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+}
+
+.step span {
+  display: inline-block;
+  background: #ff4d6d;
+  color: white;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+  line-height: 32px;
+}
+
+.fake-preview {
+  background: #fafafa;
+  border-radius: 20px;
+  padding: 40px;
+  max-width: 400px;
+  margin: 0 auto;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.08);
+}
+
+.fake-preview .question {
+  font-size: 1.3rem;
+  margin-bottom: 25px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.buttons button {
+  border: none;
+  padding: 12px 22px;
+  border-radius: 999px;
+  font-size: 1rem;
+  cursor: pointer;
+position: relative;
+
+}
+
+.buttons .yes {
+  background: #ff4d6d;
+  color: white;
+}
+
+.buttons .no {
+  background: #ddd;
+    position: relative;
+
+}
+
+.social-proof {
+  background: #fff0f3;
+  padding: 70px 20px;
+  text-align: center;
+}
+
+.quotes {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+blockquote {
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+  max-width: 220px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+}
+
+footer {
+  padding: 40px;
+  text-align: center;
+  color: #888;
+}
+.how {
+  padding: 90px 20px;
+  background: linear-gradient(180deg, #fff 0%, #fff0f3 100%);
+}
+
+.how-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.how-head {
+  text-align: center;
+  margin-bottom: 46px;
+}
+
+.how-head h2 {
+  font-size: clamp(1.9rem, 3.2vw, 2.4rem);
+  margin-bottom: 10px;
+}
+
+.how-head p {
+  color: #555;
+  font-size: 1.05rem;
+  max-width: 620px;
+  margin: 0 auto;
+}
+
+.how-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+.how-card {
+  position: relative;
+  background: #fff;
+  border-radius: 18px;
+  padding: 26px 22px 22px;
+  box-shadow: 0 14px 40px rgba(0,0,0,0.08);
+  border: 1px solid rgba(0,0,0,0.04);
+  overflow: hidden;
+}
+
+.how-icon {
+  font-size: 1.6rem;
+  margin-bottom: 14px;
+}
+
+.how-step {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  background: rgba(255,77,109,0.14);
+  color: #ff4d6d;
+  font-weight: 800;
+}
+
+.how-card h3 {
+  font-size: 1.15rem;
+  margin-bottom: 8px;
+}
+
+.how-card p {
+  color: #555;
+}
+
+.how-foot {
+  margin-top: 34px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.how-note {
+  background: rgba(255,255,255,0.9);
+  border: 1px solid rgba(0,0,0,0.05);
+  padding: 10px 14px;
+  border-radius: 999px;
+  color: #444;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  font-size: 0.95rem;
+}
+
+/* Desktop layout */
+@media (min-width: 900px) {
+  .how-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .how-card {
+    padding: 28px 24px 24px;
+  }
+}
+.how-card {
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.how-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 55px rgba(0,0,0,0.12);
+}
+/* ===== Demo PC simple ===== */
+
+
+
+.demo-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.demo-head h2 {
+  margin-bottom: 10px;
+  font-size: clamp(1.8rem, 3.5vw, 2.3rem);
+}
+
+.demo-head p {
+  color: #555;
+  margin-bottom: 34px;
+}
+
+
+.demo-card button {
+  border: none;
+  padding: 12px 22px;
+  border-radius: 999px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.demo-card .yes {
+  background: #ff4d6d;
+  color: white;
+}
+
+.demo-card .no {
+  background: #e6e6e6;
+  color: #222;
+}
+.demo-card {
+  background: #fafafa;
+  border-radius: 28px;
+  padding: 64px 36px;
+  margin: 0 auto;
+  max-width: 1000px;
+  min-height: 600px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  box-shadow: 0 22px 70px rgba(0,0,0,0.12);
+  border: 1px solid rgba(0,0,0,0.05);
+}
+
+.demo-card .question {
+  font-size: 1.6rem;
+  margin-bottom: 34px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.demo-card .buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+/* États de démo */
+.demo-card {
+  position: relative;
+  overflow: hidden;
+}
+.demo-state {
+  position: absolute;
+  inset: 0;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  opacity: 0;
+  transform: scale(0.96);
+  filter: blur(4px);
+
+  transition:
+    opacity 420ms cubic-bezier(.22,.61,.36,1),
+    transform 420ms cubic-bezier(.22,.61,.36,1),
+    filter 420ms cubic-bezier(.22,.61,.36,1);
+
+  pointer-events: none;
+}
+
+.demo-state.is-active {
+  opacity: 1;
+  transform: scale(1);
+  filter: blur(0);
+  pointer-events: auto;
+}
+
+
+/* Success screen */
+.demo-success {
+  text-align: center;
+}
+
+.success-img {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 22px;
+  margin: 0 auto 18px;
+  display: block;
+  box-shadow: 0 14px 40px rgba(0,0,0,0.12);
+}
+
+.success-title {
+  font-size: 1.6rem;
+  margin-bottom: 8px;
+}
+
+.success-text {
+  color: #444;
+  font-size: 1.05rem;
+  margin-bottom: 18px;
+}
+
+.success-back {
+  border: none;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: #111;
+  color: #fff;
+  cursor: pointer;
+}
+.demo-card .yes:active {
+  transform: scale(0.98);
+}
+
+/* Canvas feu d'artifice au-dessus de la card */
+.demo-card {
+  position: relative;
+  overflow: hidden;
+}
+
+#fireworks {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 200ms ease;
+}
+
+#fireworks.is-on {
+  opacity: 1;
+}

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Pose la question ❤️</title>
+  <meta name="description" content="Une carte animée t’attend 💌 Ouvre-la pour découvrir un message spécial." />
+
+  <!-- Canonical : idéalement l’URL actuelle (avec /p/slug) -->
+  <link rel="canonical" href="https://poselaquestion.fr/p/" />
+
+  <!-- Open Graph (preview partage) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Pose la question" />
+  <meta property="og:title" content="Une carte animée t’attend 💌" />
+  <meta property="og:description" content="Ouvre la carte pour découvrir un message spécial." />
+  <meta property="og:url" content="https://poselaquestion.fr/p/" />
+  <meta property="og:image" content="https://poselaquestion.fr/assets/img/success-demo.png" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Une carte animée t’attend 💌" />
+  <meta name="twitter:description" content="Ouvre la carte pour découvrir un message spécial." />
+  <meta name="twitter:image" content="https://poselaquestion.fr/assets/img/success-demo.png" />
+
+  <meta name="theme-color" content="#ff5a8a" />
+
+  <!-- CSS (mets des chemins cohérents : soit tous relatifs, soit tous absolus) -->
+  <link rel="stylesheet" href="/assets/css/main.css" />
+  <link rel="stylesheet" href="/assets/css/p.css" />
+
+  <!-- Favicons (corrigé en absolu aussi, pour éviter les soucis sur /p/slug) -->
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/favicon/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon/favicon-16x16.png" />
+  <link rel="manifest" href="/assets/img/favicon/site.webmanifest" />
+  <link rel="icon" href="/assets/img/favicon/favicon.ico" />
+</head>
+
+<body>
+
+<main class="page">
+  <div class="page-inner">
+
+    <div class="card" id="card">
+
+      <!-- ÉTAT QUESTION -->
+      <section class="state state-question is-active" id="stateQuestion">
+
+        <div class="question-media" id="qMediaWrap"></div>
+
+        <p class="question" id="qText">…</p>
+
+        <div class="buttons" id="buttonsWrap">
+          <button class="btn yes" id="yesBtn" type="button">Oui ❤️</button>
+          <button class="btn no demo-no" id="noBtn" type="button">Non 😅</button>
+        </div>
+      </section>
+
+      <!-- ÉTAT RÉSULTAT -->
+      <section class="state state-result" id="stateResult">
+        <div class="result-media" id="mediaWrap"></div>
+        <h2 class="result-title" id="rTitle">YESSS 💘</h2>
+        <p class="result-subtitle" id="rSubtitle"></p>
+
+        <div class="result-actions">
+          <button class="btn dark" id="replayBtn" type="button">Rejouer</button>
+        </div>
+      </section>
+
+      <!-- Canvas fireworks -->
+      <canvas id="fireworks"></canvas>
+    </div>
+
+  </div>
+</main>
+
+<script src="/assets/js/p.js"></script>
+</body>
+</html>

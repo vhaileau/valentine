@@ -1,0 +1,56 @@
+.created{
+  min-height: 100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding: 24px;
+}
+
+.created-card{
+  width: min(720px, 100%);
+  border-radius: 18px;
+  padding: 22px;
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.10);
+  backdrop-filter: blur(8px);
+}
+
+.created-card h1{
+  margin: 0 0 8px;
+  font-size: 26px;
+}
+
+.muted{
+  margin: 0 0 18px;
+  opacity: .85;
+}
+
+.link-box{
+  display:flex;
+  gap: 10px;
+  align-items:center;
+  margin: 14px 0 16px;
+}
+
+.link-box input{
+  flex:1;
+  padding: 12px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,.14);
+  background: rgba(0,0,0,.18);
+  color: #fff;
+  outline: none;
+}
+
+.actions{
+  display:flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.status{
+  margin: 12px 0 0;
+  font-size: 14px;
+  opacity: .9;
+}
